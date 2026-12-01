@@ -153,7 +153,7 @@ export function CommandPalette({
             "overflow-hidden rounded-xl border border-line bg-card shadow-lg",
           )}
         >
-          <Dialog.Title className="sr-only">Search Live Grid</Dialog.Title>
+          <Dialog.Title className="sr-only">Search Live Show Grid</Dialog.Title>
           <Dialog.Description className="sr-only">
             Search productions, cities, venues, networks and companies.
           </Dialog.Description>

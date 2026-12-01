@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /*
- * Live Grid design tokens. DESIGN.md is the source of truth for these values —
+ * Live Show Grid design tokens. DESIGN.md is the source of truth for these values —
  * change them there first, then here. Dark only at launch (AGENTS.md, locked):
  * there is deliberately no light palette and no `prefers-color-scheme` block.
  *

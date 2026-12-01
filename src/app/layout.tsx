@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Live Grid",
-    template: "%s — Live Grid",
+    default: "Live Show Grid",
+    template: "%s — Live Show Grid",
   },
   description:
     "The searchable database and calendar of live broadcast production — award shows, " +

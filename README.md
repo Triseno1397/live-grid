@@ -1,4 +1,4 @@
-# Live Grid
+# Live Show Grid
 
 The searchable operating system for live broadcast production — every award show, sports
 broadcast, live concert, game show taping, and streaming special, searchable by city,

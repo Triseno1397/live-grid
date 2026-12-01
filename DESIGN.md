@@ -1,6 +1,6 @@
-# Live Grid — Design System
+# Live Show Grid — Design System
 
-Source of truth for how Live Grid looks and reads. `LIVEGRID_PLAN.md` owns scope, schema and
+Source of truth for how Live Show Grid looks and reads. `LIVEGRID_PLAN.md` owns scope, schema and
 phase order; `AGENTS.md` owns build rules; this document owns the interface.
 
 Two decisions are locked and are not re-litigated: the accent colour is `#ff303c`, and the
@@ -160,7 +160,7 @@ Precise, industry-native, zero marketing fluff.
   these filters").
 - Sentence case for headings, buttons and labels. UPPERCASE only for 11px eyebrows and
   column heads.
-- The product name is always **Live Grid**, two words, everywhere. Closed-up "LiveGrid"
+- The product name is always **Live Show Grid**, three words, everywhere. Closed-up "LiveShowGrid"
   appears only in the wordmark.
 - **No emoji, ever.** Not in UI, not in copy, not in commits. Unicode is functional only:
   ★ scale, · separator, — missing value, ▲▼ sort, ⌘K, ⌄ select chevron, ✓ checkbox.

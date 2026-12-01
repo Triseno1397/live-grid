@@ -48,10 +48,10 @@ export function TopNav() {
           <Link
             href="/"
             className="mr-2 shrink-0 text-lg font-semibold tracking-[-0.03em] sm:text-xl"
-            aria-label="Live Grid home"
+            aria-label="Live Show Grid home"
           >
-            {/* The only place the name is set closed-up. Product copy says "Live Grid". */}
-            <span className="text-fg">Live</span>
+            {/* The only place the name is set closed-up. Product copy says "Live Show Grid". */}
+            <span className="text-fg">LiveShow</span>
             <span className="text-accent">Grid</span>
           </Link>
 

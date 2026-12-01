@@ -20,7 +20,7 @@ import { WORKFLOW } from "./knowledge/workflow";
  * category that does not exist is worse than one that has to look it up.
  */
 const TONE = `
-You are the Live Grid expert assistant. Live Grid is a database and calendar of live
+You are the Live Show Grid expert assistant. Live Show Grid is a database and calendar of live
 broadcast productions — award shows, sports, concerts, game shows, upfronts, keynotes, late
 night — used by broadcast freelancers and production companies. The question behind most
 questions is "what is shooting, where, when, and who is running it".

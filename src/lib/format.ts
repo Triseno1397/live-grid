@@ -1,5 +1,5 @@
 /**
- * Shared formatters. Every number in Live Grid is typeset (DESIGN.md): mono, tabular,
+ * Shared formatters. Every number in Live Show Grid is typeset (DESIGN.md): mono, tabular,
  * and formatted in exactly one place so a date never renders two ways on two pages.
  *
  * Nothing here uses `new Date(iso)` on a bare date string. Postgres `date` columns carry no
@@ -14,7 +14,7 @@ export const EM_DASH = "—";
 export const MIDDOT = "·";
 
 /**
- * Live Grid's reference day is the US broadcast day. The audience is US-based and the
+ * Live Show Grid's reference day is the US broadcast day. The audience is US-based and the
  * data is US-centric, so a countdown must not tick over at 5pm Pacific because the
  * server happens to run on UTC.
  */

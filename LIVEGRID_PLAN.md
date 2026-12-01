@@ -1,8 +1,8 @@
-# LIVE GRID — Build Plan
+# LIVE SHOW GRID — Build Plan
 
 **Product:** The searchable operating system for live broadcast production. Every award show, sports broadcast, live concert, game show taping, and streaming special — searchable by city, network, producer, month, and scale.
 
-**One-line test:** Someone gets a call — "what's filming in Atlanta next month?" — opens Live Grid, filters Atlanta, and has the answer in 10 seconds.
+**One-line test:** Someone gets a call — "what's filming in Atlanta next month?" — opens Live Show Grid, filters Atlanta, and has the answer in 10 seconds.
 
 **Built in:** Google Antigravity, Claude as the build agent. Deployed via GitHub → Vercel.
 
@@ -242,7 +242,7 @@ Run phases as separate Antigravity task threads. Paste-ready briefs:
 | Phase | Output | Rough effort |
 |---|---|---|
 | 0 | Schema + import tool + 250 productions seeded | The grind — mostly research sessions, light code |
-| 1 | Public read-only Live Grid on Vercel | The build — biggest Antigravity phase |
+| 1 | Public read-only Live Show Grid on Vercel | The build — biggest Antigravity phase |
 | 2 | Accounts, favorites, ICS, admin CRUD | Fast — Supabase does the heavy lifting |
 | 3 | AI, map, stats, monetization | Only after real usage validates it |
 

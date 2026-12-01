@@ -1,7 +1,7 @@
 /**
  * Remote production: trucks, compounds, REMI, and how an event reaches air from a car park.
  *
- * This is the part of the industry the Live Grid data is really about — a production's city
+ * This is the part of the industry the Live Show Grid data is really about — a production's city
  * and venue matter because they determine who gets the call and where the trucks park.
  */
 export const REMOTE = `

@@ -1,10 +1,10 @@
-# Live Grid — Agent Rules
+# Live Show Grid — Agent Rules
 
 Read `LIVEGRID_PLAN.md` before any task. It is the roadmap and source of truth for scope, schema, and phase order. Read `DESIGN.md` before any UI task — it is the source of truth for tokens, primitives, and copy. These rules apply to every session.
 
 ## Project
 
-Live Grid — searchable database + calendar of live broadcast productions (award shows, sports broadcasts, game shows, concerts, streaming specials). Core user: broadcast freelancers and production companies answering "what's filming in [city] next month?"
+Live Show Grid — searchable database + calendar of live broadcast productions (award shows, sports broadcasts, game shows, concerts, streaming specials). Core user: broadcast freelancers and production companies answering "what's filming in [city] next month?"
 
 ## Stack (locked — do not substitute)
 
@@ -38,7 +38,7 @@ Live Grid — searchable database + calendar of live broadcast productions (awar
 
 ## Writing & Naming
 
-- Product name is **Live Grid** everywhere (repo, UI, metadata). Not "Broadcast Calendar."
+- Product name is **Live Show Grid** everywhere (repo, UI, metadata). Not "Broadcast Calendar."
 - Slugs: kebab-case, stable, never regenerated on rename.
 - Copy tone: precise, industry-native, zero marketing fluff.
 

@@ -51,7 +51,7 @@ export default function ImportPage() {
   return (
     <main className="mx-auto flex max-w-3xl flex-col gap-4 px-4 pb-16 pt-6 font-mono text-base">
       <div>
-        <h1 className="text-xl font-semibold tracking-[-0.015em]">Live Grid — import</h1>
+        <h1 className="text-xl font-semibold tracking-[-0.015em]">Live Show Grid — import</h1>
         <p className="mt-1 text-fg-secondary">
           Paste a JSON array of productions. Upserts by slug; re-importing the same batch
           updates rather than duplicates.

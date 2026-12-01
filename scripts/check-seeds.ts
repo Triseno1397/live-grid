@@ -1,5 +1,5 @@
 /**
- * Live Grid — mechanical seed check.
+ * Live Show Grid — mechanical seed check.
  *
  * Run with `npm run seeds:check` before pasting anything into /admin/import.
  *

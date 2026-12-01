@@ -31,7 +31,7 @@ export default async function AdminPage() {
   if (error || !stats) {
     return (
       <main className="mx-auto max-w-5xl px-4 pb-16 pt-6 font-mono text-base">
-        <h1 className="text-xl font-semibold tracking-[-0.015em]">Live Grid — seeding status</h1>
+        <h1 className="text-xl font-semibold tracking-[-0.015em]">Live Show Grid — seeding status</h1>
         <p className="mt-4 rounded-md border border-cancelled bg-cancelled-bg p-3 text-fg">
           {error}
         </p>
@@ -55,7 +55,7 @@ export default async function AdminPage() {
   return (
     <main className="mx-auto flex max-w-5xl flex-col gap-8 px-4 pb-16 pt-6 font-mono text-base">
       <header className="flex flex-wrap items-baseline justify-between gap-2">
-        <h1 className="text-xl font-semibold tracking-[-0.015em]">Live Grid — seeding status</h1>
+        <h1 className="text-xl font-semibold tracking-[-0.015em]">Live Show Grid — seeding status</h1>
         <Link href="/admin/import" className="text-fg-secondary underline-offset-2 hover:text-fg hover:underline">
           → import
         </Link>
